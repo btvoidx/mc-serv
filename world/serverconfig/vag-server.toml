@@ -1,0 +1,13 @@
+#The maximum amount of cooldown time remaining before the server will accept another shoot packet from a client. This allows for a litle slack since the server may be lagging
+#Range: 75 ~ 1000
+cooldownThreshold = 75
+
+#Audio properties
+[audio]
+	#The maximum distance weapons can be heard by players.
+	#Range: 0.0 ~ 1.7976931348623157E308
+	gunShotMaxDistance = 100.0
+	#The maximum distance reloading can be heard by players.
+	#Range: 0.0 ~ 1.7976931348623157E308
+	reloadMaxDistance = 24.0
+
